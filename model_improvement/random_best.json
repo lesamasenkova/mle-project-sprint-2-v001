@@ -1,0 +1,10 @@
+{
+  "method": "random",
+  "params": {
+    "n_estimators": 80,
+    "min_samples_leaf": 5,
+    "max_features": 1.0
+  },
+  "val_mae": 5184687.348119461,
+  "run_id": "3686cb75a1cc4063a08175d016c6423a"
+}

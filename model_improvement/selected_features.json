@@ -1,0 +1,42 @@
+{
+  "forward": [
+    "numeric__latitude",
+    "numeric__longitude",
+    "numeric__flats_count",
+    "category__building_type_int_0",
+    "category__building_type_int_3",
+    "category__building_type_int_4",
+    "category__building_type_int_6",
+    "category__studio_False",
+    "interactions__total_area ceiling_height",
+    "bins__total_area_0.0",
+    "bins__total_area_1.0",
+    "bins__total_area_2.0",
+    "bins__total_area_3.0",
+    "bins__total_area_4.0",
+    "bins__build_year_1.0",
+    "bins__build_year_2.0",
+    "bins__build_year_4.0",
+    "area_cube__total_area^3"
+  ],
+  "backward": [
+    "numeric__rooms",
+    "numeric__total_area",
+    "numeric__longitude",
+    "numeric__ceiling_height",
+    "category__building_type_int_2",
+    "category__building_type_int_3",
+    "category__studio_False",
+    "category__is_apartment_False",
+    "category__is_apartment_True",
+    "category__has_elevator_False",
+    "category__has_elevator_True",
+    "interactions__total_area ceiling_height",
+    "interactions__rooms ceiling_height",
+    "bins__total_area_2.0",
+    "bins__build_year_0.0",
+    "bins__build_year_2.0",
+    "bins__build_year_3.0",
+    "area_cube__total_area^3"
+  ]
+}

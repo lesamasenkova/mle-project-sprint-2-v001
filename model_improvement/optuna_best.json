@@ -1,0 +1,9 @@
+{
+  "method": "optuna",
+  "val_mae": 5119917.380898957,
+  "params": {
+    "n_estimators": 60,
+    "min_samples_leaf": 2,
+    "max_features": 1.0
+  }
+}
